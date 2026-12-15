@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billy's Barbershop Bree | Cape Town CBD Barber &amp; Grooming</title>
+<meta name="description" content="Billy's Barbershop Bree at 4 Bree Street, Cape Town. Classic haircuts, skin fades, student packages, beard sculpting, hot towel shaves, threading, waxing, facials, hair treatments, colour and bleach.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F2EB;
+  --surface:#EAE4D7;
+  --surface-alt:#E0D8C8;
+  --ink:#141715;
+  --ink-soft:#48504B;
+  --forest:#1C4E3E;
+  --forest-dark:#12352A;
+  --brass:#B38036;
+  --brass-soft:#E8D3B0;
+  --line:#D3CABB;
+  --white:#FFFFFF;
+  --f-serif:"Instrument Serif","Georgia","Times New Roman",serif;
+  --f-sans:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  min-height:100vh;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--f-sans);
+  font-size:16px;
+  line-height:1.6;
+  overflow-x:hidden;
+  -webkit-text-size-adjust:100%;
+}
+a{color:inherit}
+button,input{font-family:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+
+.wrap{
+  width:100%;
+  max-width:1120px;
+  margin:0 auto;
+  padding-left:20px;
+  padding-right:20px;
+}
+
+.preview-strip{
+  background:var(--forest-dark);
+  color:#ECF4F0;
+  font-size:.8rem;
+  text-align:center;
+  padding:8px 14px;
+  line-height:1.4;
+}
+.preview-strip strong{color:#FFFFFF}
+
+header.site-header{
+  background:var(--bg);
+  border-bottom:1px solid var(--line);
+}
+header.site-header .wrap{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding-top:16px;
+  padding-bottom:16px;
+}
+.brand{
+  display:block;
+  text-decoration:none;
+  color:var(--ink);
+  min-width:0;
+}
+.brand-name{
+  display:block;
+  font-family:var(--f-serif);
+  font-weight:400;
+  font-size:1.95rem;
+  line-height:1.02;
+}
+.brand-sub{
+  display:block;
+  font-size:.66rem;
+  font-weight:800;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--forest);
+  margin-top:5px;
+  line-height:1.3;
+}
+nav.top-nav{
+  display:flex;
+  align-items:center;
+  gap:22px;
+  flex-wrap:wrap;
+}
+nav.top-nav a{
+  text-decoration:none;
+  font-weight:600;
+  font-size:.92rem;
+  color:var(--ink-soft);
+}
+nav.top-nav a:hover{color:var(--ink)}
+nav.top-nav a.nav-cta{
+  background:var(--ink);
+  color:var(--white);
+  padding:10px 18px;
+  border-radius:10px;
+  font-weight:700;
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+}
+nav.top-nav a.nav-cta:hover{background:var(--forest)}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-height:46px;
+  padding:12px 22px;
+  border-radius:10px;
+  font-weight:700;
+  font-size:.94rem;
+  text-decoration:none;
+  border:2px solid var(--ink);
+  background:var(--ink);
+  color:var(--white);
+  cursor:pointer;
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+.btn:hover{background:var(--ink-soft);border-color:var(--ink-soft)}
+.btn.forest{
+  background:var(--forest);
+  border-color:var(--forest);
+  color:var(--white);
+}
+.btn.forest:hover{background:var(--forest-dark);border-color:var(--forest-dark)}
+.btn.ghost{
+  background:transparent;
+  color:var(--ink);
+  border-color:var(--ink);
+}
+.btn.ghost:hover{background:var(--ink);color:var(--white)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero{
+  position:relative;
+  overflow:hidden;
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  right:-140px;
+  top:-80px;
+  width:420px;
+  height:420px;
+  border-radius:50%;
+  background:var(--surface-alt);
+  opacity:.8;
+  pointer-events:none;
+}
+.hero .wrap{
+  position:relative;
+  z-index:1;
+  display:grid;
+  grid-template-columns:1.25fr .75fr;
+  gap:36px;
+  align-items:start;
+  padding-top:46px;
+  padding-bottom:54px;
+}
+.hero-copy{min-width:0}
+.kicker-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  list-style:none;
+  margin:0 0 18px;
+  padding:0;
+}
+.kicker-pill{
+  display:inline-block;
+  padding:6px 13px;
+  border-radius:999px;
+  font-size:.78rem;
+  font-weight:700;
+  line-height:1.3;
+  background:var(--white);
+  border:1px solid var(--line);
+  color:var(--ink);
+}
+.kicker-pill.accent{
+  background:var(--surface);
+  border-color:var(--forest);
+  color:var(--forest-dark);
+}
+h1,h2,h3{
+  font-family:var(--f-serif);
+  font-weight:400;
+  margin:0;
+  color:var(--ink);
+  overflow-wrap:break-word;
+}
+.hero h1{
+  font-size:clamp(2.8rem,8vw,5.1rem);
+  line-height:.98;
+}
+.hero h1 em{
+  font-style:italic;
+  color:var(--forest);
+}
+.hero .lede{
+  margin:20px 0 26px;
+  font-size:1.06rem;
+  color:var(--ink-soft);
+  max-width:34rem;
+}
+
+.snapshot-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-top:5px solid var(--brass);
+  border-radius:16px;
+  padding:24px 22px;
+  min-width:0;
+}
+.snapshot-card h2{font-size:1.7rem;line-height:1.1}
+.snapshot-list{margin:14px 0 0}
+.snapshot-row{
+  display:grid;
+  grid-template-columns:82px 1fr;
+  gap:10px;
+  padding:11px 0;
+  border-top:1px solid var(--line);
+  align-items:baseline;
+}
+.snapshot-card dt{
+  font-size:.68rem;
+  font-weight:800;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--forest);
+}
+.snapshot-card dd{
+  margin:0;
+  font-size:.93rem;
+  line-height:1.45;
+  overflow-wrap:break-word;
+}
+
+section.section{padding-top:52px;padding-bottom:16px}
+.section-head{max-width:680px;margin-bottom:24px}
+.eyebrow{
+  font-size:.72rem;
+  font-weight:800;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--forest);
+}
+.section-head h2{
+  font-size:clamp(2.1rem,5.6vw,3.3rem);
+  line-height:1.04;
+  margin-top:8px;
+}
+.section-head p{
+  margin:12px 0 0;
+  color:var(--ink-soft);
+}
+
+/* Filter bar + scroll reset target */
+.filter-bar{
+  position:sticky;
+  top:0;
+  z-index:25;
+  background:var(--bg);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:12px 0 14px;
+  margin-bottom:20px;
+  scroll-margin-top:8px;
+}
+.cat-tabs{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  list-style:none;
+  margin:0 0 10px;
+  padding:2px 0 6px;
+  scrollbar-width:none;
+  -webkit-overflow-scrolling:touch;
+}
+.cat-tabs::-webkit-scrollbar{display:none}
+.cat-tabs li{flex:0 0 auto}
+.cat-btn{
+  min-height:44px;
+  padding:8px 15px;
+  border-radius:999px;
+  border:1.5px solid var(--line);
+  background:var(--white);
+  color:var(--ink);
+  font-weight:700;
+  font-size:.86rem;
+  white-space:nowrap;
+  cursor:pointer;
+  transition:background .15s ease,border-color .15s ease,color .15s ease;
+}
+.cat-btn:hover{border-color:var(--forest)}
+.cat-btn[aria-pressed="true"]{
+  background:var(--ink);
+  border-color:var(--ink);
+  color:var(--white);
+}
+.search-input{
+  display:block;
+  width:100%;
+  min-height:46px;
+  padding:11px 15px;
+  border-radius:10px;
+  border:1.5px solid var(--line);
+  background:var(--white);
+  color:var(--ink);
+  font-size:.98rem;
+}
+.search-input::placeholder{color:#78807B}
+
+/* Accordions */
+.menu-group{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:16px;
+  margin-bottom:14px;
+  overflow:hidden;
+}
+.menu-group[hidden]{display:none}
+.menu-group summary{
+  list-style:none;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:18px 20px;
+  min-height:58px;
+}
+.menu-group summary::-webkit-details-marker{display:none}
+.menu-group summary::after{
+  content:"+";
+  font-weight:700;
+  font-size:1.35rem;
+  line-height:1;
+  color:var(--forest);
+  flex:0 0 auto;
+}
+.menu-group[open] summary::after{content:"−"}
+.group-title-wrap{
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+.group-title{
+  font-family:var(--f-serif);
+  font-size:1.55rem;
+  line-height:1.1;
+  overflow-wrap:break-word;
+}
+.group-sub{
+  font-size:.76rem;
+  font-weight:700;
+  color:var(--ink-soft);
+}
+.group-count{
+  flex:0 0 auto;
+  font-size:.75rem;
+  font-weight:800;
+  padding:4px 10px;
+  border-radius:999px;
+  background:var(--white);
+  border:1px solid var(--line);
+  color:var(--forest-dark);
+}
+
+.service-rows{
+  list-style:none;
+  margin:0;
+  padding:0 20px 8px;
+}
+.service-row{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:6px 18px;
+  padding:14px 0;
+  border-top:1px solid var(--line);
+  align-items:start;
+}
+.service-row[hidden]{display:none}
+.service-info{min-width:0}
+.service-name{
+  font-weight:700;
+  font-size:1rem;
+  line-height:1.35;
+  overflow-wrap:break-word;
+}
+.service-dur{
+  display:inline-block;
+  font-size:.76rem;
+  font-weight:700;
+  color:var(--forest-dark);
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:2px 9px;
+  margin-left:8px;
+  vertical-align:middle;
+}
+.service-desc{
+  display:block;
+  font-size:.87rem;
+  font-weight:400;
+  color:var(--ink-soft);
+  margin-top:4px;
+  line-height:1.45;
+  overflow-wrap:break-word;
+}
+.service-action{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  gap:6px;
+  text-align:right;
+}
+.service-price{
+  font-family:var(--f-serif);
+  font-size:1.48rem;
+  line-height:1.05;
+  color:var(--forest-dark);
+  white-space:nowrap;
+}
+.book-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:36px;
+  padding:6px 12px;
+  border-radius:8px;
+  background:var(--white);
+  border:1.5px solid var(--ink);
+  color:var(--ink);
+  font-size:.8rem;
+  font-weight:800;
+  text-decoration:none;
+  white-space:nowrap;
+  transition:background .15s ease,color .15s ease,border-color .15s ease;
+}
+.book-btn:hover{
+  background:var(--forest);
+  border-color:var(--forest);
+  color:var(--white);
+}
+
+.empty-state{
+  display:none;
+  padding:20px 4px;
+  color:var(--ink-soft);
+}
+.menu-note{
+  margin-top:16px;
+  background:var(--white);
+  border:1px dashed var(--forest);
+  border-radius:12px;
+  padding:14px 16px;
+  font-size:.9rem;
+  color:var(--ink-soft);
+  line-height:1.5;
+}
+.menu-note strong{color:var(--ink)}
+
+/* Highlights & Visit */
+.highlights-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:16px;
+}
+.highlight-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-top:4px solid var(--forest);
+  border-radius:16px;
+  padding:22px 20px;
+  min-width:0;
+}
+.highlight-num{
+  font-family:var(--f-serif);
+  font-size:2rem;
+  line-height:1;
+  color:var(--brass);
+}
+.highlight-card h3{font-size:1.4rem;margin:10px 0 6px}
+.highlight-card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+section.visit-section{
+  padding-top:52px;
+  padding-bottom:64px;
+}
+.visit-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+}
+.panel{
+  border-radius:18px;
+  padding:clamp(22px,4vw,36px);
+  min-width:0;
+}
+.panel.dark{
+  background:var(--ink);
+  color:var(--white);
+  border-top:5px solid var(--brass);
+}
+.panel.dark h2{color:var(--white)}
+.panel.dark .eyebrow{color:var(--brass-soft)}
+.panel.light{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-top:5px solid var(--forest);
+}
+.panel h2{font-size:clamp(1.9rem,4.8vw,2.8rem);margin:8px 0 16px;line-height:1.04}
+.address-block{
+  font-family:var(--f-serif);
+  font-size:clamp(1.55rem,4.2vw,2.1rem);
+  line-height:1.15;
+  overflow-wrap:break-word;
+}
+.address-block span{display:block;color:#D2D8D5}
+.region-note{margin:10px 0 22px;color:#C4CCC8;font-size:.93rem}
+.panel.dark .btn.forest{
+  background:var(--brass);
+  border-color:var(--brass);
+  color:var(--ink);
+}
+.panel.dark .btn.forest:hover{
+  background:#C8964B;
+  border-color:#C8964B;
+}
+.panel.dark .btn.ghost{
+  color:var(--white);
+  border-color:rgba(255,255,255,.65);
+}
+.panel.dark .btn.ghost:hover{
+  background:var(--white);
+  color:var(--ink);
+}
+
+.info-list{
+  list-style:none;
+  margin:0 0 16px;
+  padding:0;
+}
+.info-list li{
+  padding:12px 0;
+  border-bottom:1px solid var(--line);
+  font-size:.95rem;
+  line-height:1.45;
+}
+.info-list li strong{display:block;color:var(--ink)}
+.info-list li span{color:var(--ink-soft)}
+.info-note{
+  margin:0 0 20px;
+  padding:12px 14px;
+  background:var(--white);
+  border-left:4px solid var(--forest);
+  border-radius:0 10px 10px 0;
+  font-size:.9rem;
+  color:var(--ink-soft);
+}
+
+footer{
+  border-top:1px solid var(--line);
+  color:var(--ink-soft);
+  padding:26px 0 36px;
+  font-size:.88rem;
+  text-align:center;
+  line-height:1.5;
+}
+footer strong{color:var(--ink)}
+footer p{margin:4px 0}
+
+.mobile-bar{display:none}
+
+@media (max-width:920px){
+  .hero .wrap{grid-template-columns:1fr;gap:24px}
+  .highlights-grid,.visit-grid{grid-template-columns:1fr}
+  nav.top-nav a:not(.nav-cta){display:none}
+}
+
+@media (max-width:720px){
+  body{padding-bottom:84px}
+  nav.top-nav{display:none}
+  .brand{text-align:center;width:100%}
+  .hero .wrap{padding-top:32px;padding-bottom:40px}
+  .mobile-bar{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    position:fixed;
+    left:0;
+    right:0;
+    bottom:0;
+    z-index:50;
+    background:var(--bg);
+    border-top:1px solid var(--line);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));
+  }
+  .mobile-bar .btn{
+    width:100%;
+    padding:12px 10px;
+    font-size:.9rem;
+    min-height:46px;
+  }
+}
+
+@media (max-width:420px){
+  .wrap{padding-left:16px;padding-right:16px}
+  .brand-name{font-size:1.75rem}
+  .brand-sub{letter-spacing:.12em;font-size:.6rem}
+  .service-row{grid-template-columns:1fr;gap:8px}
+  .service-action{
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    text-align:left;
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn,.cat-btn,.book-btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="preview-bar">Concept preview for <strong>Billy's Barbershop Bree</strong>. Not the official website.</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-name">Billy's Barbershop Bree</span>
+      <span class="brand-sub">4 Bree Street · Cape Town</span>
+    </a>
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#highlights">Craft</a>
+      <a href="#visit">Visit</a>
+      <a class="nav-cta" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <ul class="kicker-list">
+          <li><span class="kicker-pill accent">4 Bree Street · Cape Town</span></li>
+          <li><span class="kicker-pill">Booksy &amp; Fresha Booking</span></li>
+        </ul>
+        <h1>Razor-sharp cuts on <em>Bree Street</em>.</h1>
+        <p class="lede">Classic men's haircuts, skin fades, student packages, beard sculpting, hot towel shaves, threading, waxing, facials, hair treatments, colour, and bleach in Cape Town.</p>
+        <div class="cta-row">
+          <a class="btn forest" href="#services">Explore services</a>
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=4+Bree+Street+Cape+Town" target="_blank" rel="noopener noreferrer">Get directions</a>
+        </div>
+      </div>
+
+      <aside class="snapshot-card" aria-label="Shop summary">
+        <h2>Shop snapshot</h2>
+        <dl class="snapshot-list">
+          <div class="snapshot-row">
+            <dt>Location</dt>
+            <dd><strong>4 Bree Street</strong><br>Cape Town</dd>
+          </div>
+          <div class="snapshot-row">
+            <dt>Menu</dt>
+            <dd>Haircuts &amp; fades, scholar &amp; kids, beard &amp; shave, threading &amp; waxing, facials, treatments &amp; colour</dd>
+          </div>
+          <div class="snapshot-row">
+            <dt>From</dt>
+            <dd>R100 (Precision Beard Sculpt from R100 on Fresha; Detailer Wax &amp; Brow Threading R100 on Booksy)</dd>
+          </div>
+          <div class="snapshot-row">
+            <dt>Booking</dt>
+            <dd>Direct links to Booksy &amp; Fresha</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Services &amp; pricing</div>
+        <h2>Complete service menu.</h2>
+        <p>Use the category pills or search bar to filter services. Picking a new filter automatically scrolls back to the top of the filter bar.</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <ul class="cat-tabs" id="catTabs">
+          <li><button type="button" class="cat-btn" data-filter="all" aria-pressed="true">All Services</button></li>
+          <li><button type="button" class="cat-btn" data-filter="popular" aria-pressed="false">Popular</button></li>
+          <li><button type="button" class="cat-btn" data-filter="haircuts-fades" aria-pressed="false">Haircuts &amp; Fades</button></li>
+          <li><button type="button" class="cat-btn" data-filter="scholar-kids" aria-pressed="false">Scholar &amp; Kids</button></li>
+          <li><button type="button" class="cat-btn" data-filter="beard-shave" aria-pressed="false">Beard &amp; Shave</button></li>
+          <li><button type="button" class="cat-btn" data-filter="threading-waxing" aria-pressed="false">Threading &amp; Waxing</button></li>
+          <li><button type="button" class="cat-btn" data-filter="facials" aria-pressed="false">Facials</button></li>
+          <li><button type="button" class="cat-btn" data-filter="treatments-colour" aria-pressed="false">Treatments, Colour &amp; Bleach</button></li>
+        </ul>
+        <input class="search-input" id="serviceSearch" type="search" placeholder="Search services (e.g. skin fade, student, beard, threading, keratin, bleach)..." aria-label="Search services" autocomplete="off">
+      </div>
+
+      <div id="menuList">
+        <!-- 1. Popular -->
+        <details class="menu-group" data-cat="popular" open>
+          <summary>
+            <span class="group-title-wrap">
+              <span class="group-title">Popular</span>
+              <span class="group-sub">Featured cuts, grooming &amp; facials</span>
+            </span>
+            <span class="group-count" data-total="4">4</span>
+          </summary>
+          <ul class="service-rows">
+            <li class="service-row" data-cat="popular">
+              <div class="service-info">
+                <span class="service-name">Classic Men's Haircut<span class="service-dur">30min</span></span>
+                <span class="service-desc">Short-to-medium style with side part or combed-back finish; can include a fade or taper.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R330</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="popular">
+              <div class="service-info">
+                <span class="service-name">Skin Fade<span class="service-dur">30min</span></span>
+                <span class="service-desc">Low, medium, high, taper, or burst fade tailored to your features for a clean finish.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R350</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="popular">
+              <div class="service-info">
+                <span class="service-name">Precision Beard Sculpt<span class="service-dur">30min</span></span>
+                <span class="service-desc">Clipper shaping with straight-razor cheek and neck lines, hot towel, and skincare.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R200</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="popular">
+              <div class="service-info">
+                <span class="service-name">Express Facial<span class="service-dur">30min</span></span>
+                <span class="service-desc">Includes a blackhead removal mask for skin restoration.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R300</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 2. Haircuts & Fades -->
+        <details class="menu-group" data-cat="haircuts-fades" open>
+          <summary>
+            <span class="group-title-wrap">
+              <span class="group-title">Haircuts &amp; Fades</span>
+              <span class="group-sub">Cuts, fades &amp; seniors on Booksy &amp; Fresha</span>
+            </span>
+            <span class="group-count" data-total="4">4</span>
+          </summary>
+          <ul class="service-rows">
+            <li class="service-row" data-cat="haircuts-fades">
+              <div class="service-info">
+                <span class="service-name">Classic Men's Haircut<span class="service-dur">30min</span></span>
+                <span class="service-desc">Versatile short-to-medium haircut with side part, combed-back finish, or fade/taper.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R330</span>
+                <a class="book-btn" href="https://www.fresha.com/a/billys-cape-town-cape-town-4-bree-street-ly09kqrm" target="_blank" rel="noopener noreferrer">Book on Fresha</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="haircuts-fades">
+              <div class="service-info">
+                <span class="service-name">Skin Fade<span class="service-dur">30min</span></span>
+                <span class="service-desc">Low, medium, high, taper, or burst fade tailored to your features.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R350</span>
+                <a class="book-btn" href="https://www.fresha.com/a/billys-cape-town-cape-town-4-bree-street-ly09kqrm" target="_blank" rel="noopener noreferrer">Book on Fresha</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="haircuts-fades">
+              <div class="service-info">
+                <span class="service-name">The Monoclipper (Buzz Cut)<span class="service-dur">15min</span></span>
+                <span class="service-desc">All-over machine-cut style using a single blade guard.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R250</span>
+                <a class="book-btn" href="https://www.fresha.com/a/billys-cape-town-cape-town-4-bree-street-ly09kqrm" target="_blank" rel="noopener noreferrer">Book on Fresha</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="haircuts-fades">
+              <div class="service-info">
+                <span class="service-name">Pensioners / Seniors Haircut<span class="service-dur">30min</span></span>
+                <span class="service-desc">Tailored cut for seniors on Booksy.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R250</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 3. Scholar & Kids -->
+        <details class="menu-group" data-cat="scholar-kids" open>
+          <summary>
+            <span class="group-title-wrap">
+              <span class="group-title">Scholar &amp; Kids</span>
+              <span class="group-sub">Student &amp; kids grooming options</span>
+            </span>
+            <span class="group-count" data-total="3">3</span>
+          </summary>
+          <ul class="service-rows">
+            <li class="service-row" data-cat="scholar-kids">
+              <div class="service-info">
+                <span class="service-name">The Complete Student Package<span class="service-dur">30min</span></span>
+                <span class="service-desc">Clippers on sides and back with scissors on top, wash, massage, and styling.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R280</span>
+                <a class="book-btn" href="https://www.fresha.com/a/billys-cape-town-cape-town-4-bree-street-ly09kqrm" target="_blank" rel="noopener noreferrer">Book Student on Fresha</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="scholar-kids">
+              <div class="service-info">
+                <span class="service-name">English Student Deluxe Service<span class="service-dur">30min</span></span>
+                <span class="service-desc">Student haircut, beard, wash, and massage on Booksy.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R300</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book Student on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="scholar-kids">
+              <div class="service-info">
+                <span class="service-name">Cool Kid Cut (Under 13)</span>
+                <span class="service-desc">Haircut for children under 13 on Booksy (R250) and Fresha (R220).</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R250</span>
+                <a class="book-btn" href="https://www.fresha.com/p/billys-barbers-barbershop-2953955" target="_blank" rel="noopener noreferrer">Book Kids on Fresha</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 4. Beard & Shave -->
+        <details class="menu-group" data-cat="beard-shave" open>
+          <summary>
+            <span class="group-title-wrap">
+              <span class="group-title">Beard &amp; Shave</span>
+              <span class="group-sub">Beard trims, sculpting &amp; hot towel shaves</span>
+            </span>
+            <span class="group-count" data-total="4">4</span>
+          </summary>
+          <ul class="service-rows">
+            <li class="service-row" data-cat="beard-shave">
+              <div class="service-info">
+                <span class="service-name">Precision Beard Sculpt<span class="service-dur">15–30min</span></span>
+                <span class="service-desc">Clipper shaping, straight-razor lines, hot towel, and skincare (from R100 on Fresha; R200 on Booksy).</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">from R100</span>
+                <a class="book-btn" href="https://www.fresha.com/a/billys-cape-town-cape-town-4-bree-street-ly09kqrm" target="_blank" rel="noopener noreferrer">Book on Fresha</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="beard-shave">
+              <div class="service-info">
+                <span class="service-name">Express Beard Trim (Clippers Only)<span class="service-dur">30min</span></span>
+                <span class="service-desc">Straightforward clipper trim to tidy and shape your beard without a razor lineup.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R150</span>
+                <a class="book-btn" href="https://www.fresha.com/a/billys-cape-town-cape-town-4-bree-street-ly09kqrm" target="_blank" rel="noopener noreferrer">Book on Fresha</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="beard-shave">
+              <div class="service-info">
+                <span class="service-name">The Ultimate Shave (Hot Towel Shave)<span class="service-dur">30min</span></span>
+                <span class="service-desc">Hot towel shave with calming, hydrating skincare.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R200</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="beard-shave">
+              <div class="service-info">
+                <span class="service-name">Precision Beard Sculpt (Booksy)<span class="service-dur">30min</span></span>
+                <span class="service-desc">Clipper shaping, straight-razor lines, hot towel, and skincare booked via Booksy.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R200</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 5. Threading & Waxing -->
+        <details class="menu-group" data-cat="threading-waxing" open>
+          <summary>
+            <span class="group-title-wrap">
+              <span class="group-title">Threading &amp; Waxing</span>
+              <span class="group-sub">Brows, full face, nose, ears &amp; detail work</span>
+            </span>
+            <span class="group-count" data-total="4">4</span>
+          </summary>
+          <ul class="service-rows">
+            <li class="service-row" data-cat="threading-waxing">
+              <div class="service-info">
+                <span class="service-name">The Detailer Wax (Nose &amp; Ears)<span class="service-dur">15min</span></span>
+                <span class="service-desc">Waxing for unwanted nose and ear hair.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R100</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="threading-waxing">
+              <div class="service-info">
+                <span class="service-name">Precision Brow Design (Threading)<span class="service-dur">15min</span></span>
+                <span class="service-desc">Eyebrow shaping by threading suited to sensitive skin.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R100</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="threading-waxing">
+              <div class="service-info">
+                <span class="service-name">The Sharp &amp; Clean Finish (Waxing and Threading)<span class="service-dur">30min</span></span>
+                <span class="service-desc">Waxing or threading to clean up stray hairs around hairlines, brows, and cheeks.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R180</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="threading-waxing">
+              <div class="service-info">
+                <span class="service-name">The Sharp Definition (Full Face Threading)<span class="service-dur">30min</span></span>
+                <span class="service-desc">Full-face threading across brows, cheeks, and forehead.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R200</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 6. Facials -->
+        <details class="menu-group" data-cat="facials" open>
+          <summary>
+            <span class="group-title-wrap">
+              <span class="group-title">Facials</span>
+              <span class="group-sub">Express &amp; Depot facial treatments</span>
+            </span>
+            <span class="group-count" data-total="2">2</span>
+          </summary>
+          <ul class="service-rows">
+            <li class="service-row" data-cat="facials">
+              <div class="service-info">
+                <span class="service-name">Express Facial<span class="service-dur">30min</span></span>
+                <span class="service-desc">Includes a blackhead removal mask for skin restoration.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R300</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="facials">
+              <div class="service-info">
+                <span class="service-name">Depot Full Facial: The Pure Refresh<span class="service-dur">30min</span></span>
+                <span class="service-desc">Purifying full facial treatment for all skin types.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R500</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <!-- 7. Treatments, Colour & Bleach -->
+        <details class="menu-group" data-cat="treatments-colour" open>
+          <summary>
+            <span class="group-title-wrap">
+              <span class="group-title">Treatments, Colour &amp; Bleach</span>
+              <span class="group-sub">Wash &amp; style, scalp &amp; keratin, camo, bleach &amp; toner</span>
+            </span>
+            <span class="group-count" data-total="7">7</span>
+          </summary>
+          <ul class="service-rows">
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">Hair Tonic for Dry Scalp</span>
+                <span class="service-desc">Relieves dry scalp and helps manage dandruff while conditioning hair.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R150</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">Camo for Beard<span class="service-dur">30min</span></span>
+                <span class="service-desc">Beard colour blending service.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R150</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">The Groom &amp; Go (Wash and Style)<span class="service-dur">15min</span></span>
+                <span class="service-desc">Deep-cleansing wash, scalp massage, and styling.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R200</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">Kevin Murphy : The Scalp Detox<span class="service-dur">30min</span></span>
+                <span class="service-desc">Micro-sphere scrub treatment to lift product build-up and oils.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R200</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">Hair Botox: The Ultimate Hair Reviver<span class="service-dur">30min</span></span>
+                <span class="service-desc">Restorative hair treatment to smooth frizz and strengthen hair.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R250</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">Toner<span class="service-dur">30min</span></span>
+                <span class="service-desc">Hair toning service.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R300</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">The Pepper Up (Camo)<span class="service-dur">15min</span></span>
+                <span class="service-desc">Grey-blending hair camo service.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R400</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">Bleach<span class="service-dur">45min</span></span>
+                <span class="service-desc">Hair bleaching service.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R500</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+            <li class="service-row" data-cat="treatments-colour">
+              <div class="service-info">
+                <span class="service-name">The Smooth Control Treatment (Keratin)<span class="service-dur">55min</span></span>
+                <span class="service-desc">Keratin smoothing treatment starting at R600.</span>
+              </div>
+              <div class="service-action">
+                <span class="service-price">R600+</span>
+                <a class="book-btn" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+              </div>
+            </li>
+          </ul>
+        </details>
+
+        <p class="empty-state" id="emptyState">No services match your filter or search. Try another category or clear the search box.</p>
+      </div>
+
+      <div class="menu-note">
+        <strong>Booking &amp; menu note:</strong> Services and prices shown come from Billy's Barbershop Bree's Booksy and Fresha listings. If you share deeper category/service URLs from Booksy or Fresha or any extra services from their live menu, they can be wired directly into the corresponding rows.
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Grooming craft</div>
+        <h2>What sets Bree Street apart.</h2>
+      </div>
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-num">01</div>
+          <h3>Precision barbering</h3>
+          <p>Classic cuts, skin fades, buzz cuts, and hot towel shaves tailored to face shape and hair texture.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-num">02</div>
+          <h3>Full grooming range</h3>
+          <p>Student options, beard sculpting, threading, waxing, facials, keratin, camo, bleach, and toner under one roof.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-num">03</div>
+          <h3>Straightforward booking</h3>
+          <p>Pick your service and book directly through Booksy or Fresha for 4 Bree Street, Cape Town.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit-section" id="visit">
+    <div class="wrap">
+      <div class="visit-grid">
+        <div class="panel dark">
+          <div class="eyebrow">Location</div>
+          <h2>4 Bree Street.</h2>
+          <div class="address-block">
+            4 Bree Street
+            <span>Cape Town, South Africa</span>
+          </div>
+          <p class="region-note">Cape Town CBD · Booksy &amp; Fresha booking</p>
+          <div class="cta-row">
+            <a class="btn forest" href="https://www.google.com/maps/search/?api=1&amp;query=4+Bree+Street+Cape+Town" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+            <a class="btn ghost" href="https://www.fresha.com/a/billys-cape-town-cape-town-4-bree-street-ly09kqrm" target="_blank" rel="noopener noreferrer">Open on Fresha</a>
+          </div>
+        </div>
+
+        <div class="panel light">
+          <div class="eyebrow">Appointments</div>
+          <h2>Book online.</h2>
+          <ul class="info-list">
+            <li>
+              <strong>Booksy</strong>
+              <span>Book haircuts, beard sculp/shave, threading/waxing, facials, treatments &amp; colour</span>
+            </li>
+            <li>
+              <strong>Fresha</strong>
+              <span>Book student packages, skin fades, classic haircuts, buzz cuts &amp; beard grooming</span>
+            </li>
+          </ul>
+          <p class="info-note">Live appointment slots and daily shop times are shown directly on Booksy and Fresha.</p>
+          <a class="btn forest" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book on Booksy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Billy's Barbershop Bree</strong> · 4 Bree Street, Cape Town</p>
+    <p>Concept preview. Services, pricing, and appointment times are managed on Booksy and Fresha.</p>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="region" aria-label="Quick actions">
+  <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=4+Bree+Street+Cape+Town" target="_blank" rel="noopener noreferrer">Directions</a>
+  <a class="btn forest" href="https://booksy.com/en-za/15580_billys-barbershop-bree_barbers_58419_kaapstad" target="_blank" rel="noopener noreferrer">Book Now</a>
+</div>
+
+<script>
+(function(){
+  var activeCat = 'all';
+  var query = '';
+  var groups = [].slice.call(document.querySelectorAll('#menuList .menu-group'));
+  var buttons = [].slice.call(document.querySelectorAll('#catTabs .cat-btn'));
+  var searchEl = document.getElementById('serviceSearch');
+  var emptyEl = document.getElementById('emptyState');
+  var filterBar = document.getElementById('filterBar');
+
+  // Fix initial count on Treatments, Colour & Bleach (9 rows)
+  var tcGroup = document.querySelector('.menu-group[data-cat="treatments-colour"] .group-count');
+  if(tcGroup){
+    tcGroup.setAttribute('data-total', '9');
+    tcGroup.textContent = '9';
+  }
+
+  function applyFilter(){
+    var visibleGroups = 0;
+    groups.forEach(function(group){
+      var catMatch = (activeCat === 'all' || group.getAttribute('data-cat') === activeCat);
+      var rows = [].slice.call(group.querySelectorAll('.service-row'));
+      var shownInGroup = 0;
+
+      rows.forEach(function(row){
+        var hay = (row.textContent + ' ' + group.querySelector('.group-title').textContent).toLowerCase();
+        var match = catMatch && (!query || hay.indexOf(query) !== -1);
+        row.hidden = !match;
+        if(match) shownInGroup++;
+      });
+
+      group.hidden = (shownInGroup === 0);
+      var countBadge = group.querySelector('.group-count');
+      if(countBadge) countBadge.textContent = shownInGroup;
+      if(shownInGroup > 0){
+        visibleGroups++;
+        if(query) group.open = true;
+      }
+    });
+    emptyEl.style.display = visibleGroups ? 'none' : 'block';
+  }
+
+  function scrollToFilterTop(){
+    if(!filterBar) return;
+    var rect = filterBar.getBoundingClientRect();
+    var targetY = window.scrollY + rect.top - 8;
+    if(window.scrollY > targetY + 4){
+      window.scrollTo({top: Math.max(0, targetY), behavior: 'smooth'});
+    }
+  }
+
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      activeCat = btn.getAttribute('data-filter');
+      buttons.forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+      scrollToFilterTop();
+    });
+  });
+
+  if(searchEl){
+    searchEl.addEventListener('input', function(e){
+      query = e.target.value.trim().toLowerCase();
+      applyFilter();
+    });
+  }
+
+  try{
+    if(window.matchMedia && window.matchMedia('(max-width:720px)').matches){
+      groups.forEach(function(g, idx){ g.open = (idx === 0); });
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
